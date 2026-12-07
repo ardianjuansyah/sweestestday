@@ -18,6 +18,9 @@ document.getElementById("typing-title");
 const text =
 document.getElementById("typing-text");
 
+const authorSignature =
+document.querySelector(".author-signature");
+
 const fireworks =
 document.querySelector(".fireworks");
 
@@ -29,12 +32,25 @@ const titleText =
 "Happy Birthday Sayang 💖";
 
 const messageText =
-`panjang umur sehat selalu cantikuu lancar rejekinya yaa, selamat bertambah usia makin sabar selalu kuat doa terbaik buat kamu sayangg, semoga di tahun ini semesta selalu berpihak sama kamu bisa dapetin apa yang kamu selama ini kamu perjuangin, bahagia selamanya sayangg...
-selamat menjadi lebih dewasa, semoga selalu di kuatin imanya, dimudahin urusanya, selalu di kasih keselamatan dimana pun kamu berada yaa...
-jangan tinggalin solat, ibadahnya jangan lupa selalu bersyukur sayang.
-makasih udah lahir ke dunia buat berbagi kebahagiaan hehe, aku beruntung banget punya kamu sayangg.
-selalu semangat ngejalanin harinya yaa, tetep jaga kesehatan juga, gaboleh lelah buat perbaiki diri sendiri dari sebelomnya.
-yang cantik, hebat cuma sayangkuu ini aku selalu bangga sama kamuu, kamu yang terbaik hari ini, esok dan seterusnya 💕`;
+`panjang umur, sehat selalu cantikkuu, lancar rezekinya yaa. selamat bertambah usia, makin dewasa, makin sabar, selalu kuat buat menghadapi apa pun. doa terbaik selalu buat kamu sayangg. semoga di taun ini semesta selalu berpihak sama kamu, semoga satu per satu hal yang selama ini kamu perjuangin bisa cepet kamu dapetin. semoga semua keinginan, harapan, impian yang kamu simpen dalam hati bisa cepet terwujud. bahagia selamanya yaa sayangg...
+
+selamat menjadi pribadi yang lebih dewasa. semoga selalu dikuatin imannya, dimudahin segala urusannya, dilancarin setiap langkahnya, selalu dikasih keselamatan di mana pun kamu berada. semoga Allah selalu jagain kamu, dijauhin dari hal-hal buruk, di pertemuin kamu sama banyak hal baik dalam hidup.
+
+jangan tinggalin solat, ibadahnya jangan lupa, selalu belajar buat bersyukur dalam keadaan apa pun yaa sayang. kalau suatu saat hari-harimu ngerasa berat, jangan lupa kalau kamu udah sejauh ini bertahan dan berjuang. kamu hebat, bahkan pas saat kamu sendiri ngerasa belum cukup baik.
+
+makasih udah lahir ke dunia udah hadir buat berbagi banyak kebahagiaan hehe. aku beruntung banget bisa kenal, punya seseorang kayak kamu. makasih udah jadi bagian dari hari-hariku, udah ngasih banyak warna, udah jadi seseorang yang  berarti buat aku.
+
+selalu semangat ngejalanin hari-harinya yaa. tetap jaga kesehatan, jangan terlalu keras sama diri sendiri, jangan lupa istirahat kalok capek. gaboleh lelah buat terus perbaiki diri jadi lebih baik dari sebelomnya. kalau ada sesuatu yang belom berhasil sekarang, nggak apa-apa, masih ada hari esok buat mencoba lagi. jangan pernah ngerasa tertinggal dari siapa pun, karena setiap orang punya waktunya masing-masing.
+
+kalok nanti ada hari di mana kamu ngerasa capek sama semuanya, semoga kamu selalu punya kekuatan buat melewatinya. jangan lupa kalok kamu juga berhak bahagia, berhak istirahat, berhak dapetin hal-hal baik setelah semua usaha yang udah kamu lakuin.
+
+satu hal yang perlu kamu tauk, aku selalu bangga sama kamu. bangga sama semua usaha kamu, sama perjuangan kamu, bahkan sama hal-hal kecil yang mungkin nggak pernah kamu ceritain ke siapa-siapa. nggak harus selalu sempurna buat bisa jadi seseorang yang hebat. buat aku, kamu udah lebih dari cukup.
+
+yang cantik, yang hebat, yang selalu punya tempat spesial di hati aku, cuma sayangkuu ini. semoga aku masih bisa terus liat kamu tumbuh jadi perempuan yang lebih bahagia, lebih kuat, makin dekat sama semua impianmu.
+
+sekali lagi, selamat ulang tahun yaa sayanggg. jangan pernah berhenti jadi diri kamu sendiri, jangan pernah kehilangan senyum cantikmu, jangan lupa kalok ada seseorang yang selalu do'ain hal-hal baik buat kamu.
+
+aku sayang kamu, hari ini, esok, sampe seterusnya. kamu yang terbaik, sekarang, besok, di setiap umur yang akan kamu lewati nanti. bahagia selalu yaa cintakuuu. 💕`;
 
 /* =========================
 VARIABLE
@@ -142,6 +158,9 @@ function goBack(){
   // clear text
   title.innerHTML = "";
   text.innerHTML = "";
+  if(authorSignature){
+    authorSignature.classList.remove("show");
+  }
 
   // hide surprise
   surprise.classList.add("hidden");
@@ -170,6 +189,9 @@ function startTyping(){
 
   title.innerHTML = "";
   text.innerHTML = "";
+  if(authorSignature){
+    authorSignature.classList.remove("show");
+  }
 
   let i = 0;
   let j = 0;
@@ -191,6 +213,7 @@ function startTyping(){
 
     else{
 
+      typingTimeout =
       setTimeout(typeMessage,400);
 
     }
@@ -209,6 +232,17 @@ function startTyping(){
 
       typingTimeout =
       setTimeout(typeMessage,35);
+
+    }
+
+    else if(authorSignature){
+
+      typingTimeout =
+      setTimeout(()=>{
+
+        authorSignature.classList.add("show");
+
+      },300);
 
     }
 
