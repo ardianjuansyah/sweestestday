@@ -1,0 +1,114 @@
+<!-- =========================
+FILE: index.html
+========================= -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MUSIC -->
+<audio id="bg-music" loop>
+  <source src="audio.mp3" type="audio/mp3">
+</audio>
+
+<!-- FIREWORK -->
+<div class="fireworks"></div>
+
+
+<!-- PAGE 1 -->
+<section class="intro">
+
+  <h1 class="title">
+    Happy Birthday 💖
+  </h1>
+
+  <!-- GIFT -->
+<div class="gift-wrapper">
+
+  <div class="gift-box" onclick="openGift()">
+
+    <div class="gift-lid"></div>
+
+    <div class="gift-body"></div>
+
+    <div class="gift-ribbon"></div>
+
+    <div class="gift-bow"></div>
+
+    <!-- HEART -->
+  <div class="heart-container"></div>
+
+  </div>
+  
+</div>
+
+  <p class="click-text">
+    Klik kado untuk kejutan ✨
+  </p>
+
+</section>
+
+<!-- PAGE 2 -->
+<section class="surprise hidden" id="surprise">
+
+  <button class="back-btn" onclick="goBack()">
+  ⬅ Kembali
+</button>
+
+  <div class="surprise-content">
+    <div class="calendar-card">
+      <div class="calendar-heading">
+        <h2 class="calendar-date">11 Desember</h2>
+        <span class="calendar-year">2026</span>
+      </div>
+
+      <div class="calendar-weekdays" aria-hidden="true">
+        <span>Min</span><span>Sen</span><span>Sel</span><span>Rab</span>
+        <span>Kam</span><span>Jum</span><span>Sab</span>
+      </div>
+
+      <div class="calendar-days" role="grid" aria-label="Kalender Desember 2026, tanggal 11 ditandai">
+        <span class="day empty" aria-hidden="true"></span>
+        <span class="day empty" aria-hidden="true"></span>
+        <span class="day">1</span><span class="day">2</span><span class="day">3</span>
+        <span class="day">4</span><span class="day">5</span>
+        <span class="day">6</span><span class="day">7</span><span class="day">8</span>
+        <span class="day">9</span><span class="day">10</span>
+        <span class="day is-special" aria-label="11 Desember">11</span>
+        <span class="day">12</span>
+        <span class="day">13</span><span class="day">14</span><span class="day">15</span>
+        <span class="day">16</span><span class="day">17</span><span class="day">18</span>
+        <span class="day">19</span>
+        <span class="day">20</span><span class="day">21</span><span class="day">22</span>
+        <span class="day">23</span><span class="day">24</span><span class="day">25</span>
+        <span class="day">26</span>
+        <span class="day">27</span><span class="day">28</span><span class="day">29</span>
+        <span class="day">30</span><span class="day">31</span>
+        <span class="day empty" aria-hidden="true"></span>
+        <span class="day empty" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <div class="message-card">
+      <h1 id="typing-title"></h1>
+      <p id="typing-text"></p>
+      <p class="author-signature">by ardian juansyah</p>
+    </div>
+
+    <figure class="photos">
+      <img src="poto.jpeg" class="photo" alt="Foto kita berdua">
+    </figure>
+  </div>
+
+</section>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
